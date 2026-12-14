@@ -8,7 +8,7 @@ import {
   shouldRefreshSitemapsOnCycle,
   shouldSkipHydrationByCounts,
 } from './autopilotLogic.ts';
-import { db, initSchema, insertSitemapEntriesBatchDetailed } from './db.ts';
+import { db, getSitemapMetaAll, initSchema, insertSitemapEntriesBatchDetailed, saveAutopilotConfig, setSitemapMeta } from './db.ts';
 
 test('parseSitemapSourceList parses multiple sites and direct XML sitemaps and deduplicates', () => {
   const parsed = parseSitemapSourceList([
@@ -188,3 +188,135 @@ test('insertSitemapEntriesBatchDetailed returns only brand-new URLs in newEntrie
   }
 });
 
+test('shouldRefreshSitemapsOnCycle forces refresh when configured source changes', () => {
+  const now = Date.parse('2026-12-14T10:00:00.000Z');
+  const tenSecondsAgo = new Date(now - 10_000).toISOString();
+
+  assert.equal(
+    shouldRefreshSitemapsOnCycle({
+      hasSources: true,
+      sitemapEntriesCount: 5000,
+      incompleteSitemap: false,
+      sourceChanged: true,
+      pendingCount: 12,
+      lastDiscoveryAtIso: tenSecondsAgo,
+      nowMs: now,
+      intervalSeconds: FOUR_HOURS_SECONDS,
+      sitemapRefreshEnabled: false,
+    }),
+    true
+  );
+});
+
+test('saveAutopilotConfig invalidates sitemap_meta discovery state when sitemap_urls changes', () => {
+  initSchema();
+  const prevCfg = db.prepare('SELECT sitemap_urls FROM autopilot_config WHERE id = 1').get() as { sitemap_urls?: string };
+  const prevMeta = getSitemapMetaAll();
+
+  try {
+    saveAutopilotConfig({ sitemap_urls: 'https://site-old.example/sitemap.xml' });
+    setSitemapMeta('last_discovery_url', 'https://site-old.example/sitemap.xml');
+    setSitemapMeta('last_discovery_at', '2026-12-14T09:00:00.000Z');
+    setSitemapMeta('sitemap_discovery_complete', 'true');
+
+    saveAutopilotConfig({ sitemap_urls: 'https://miaw.tv/sitemap.xml' });
+    const metaAfter = getSitemapMetaAll();
+    assert.equal(metaAfter.last_discovery_url, undefined);
+    assert.equal(metaAfter.last_discovery_at, undefined);
+    assert.equal(metaAfter.sitemap_discovery_complete, undefined);
+  } finally {
+    saveAutopilotConfig({ sitemap_urls: prevCfg?.sitemap_urls || 'https://miaw.tv/sitemap.xml' });
+    db.prepare('DELETE FROM sitemap_meta').run();
+    for (const [k, v] of Object.entries(prevMeta)) {
+      setSitemapMeta(k, v);
+    }
+  }
+});
+
+test('initSchema purges legacy catalogue.exemple.org DB rows and honors SOURCE_BASE_URL + AUTO_PILOT_ENABLED on pre-existing row', async () => {
+  const fs = await import('node:fs');
+  const os = await import('node:os');
+  const path = await import('node:path');
+  const { execFileSync } = await import('node:child_process');
+  const { DatabaseSync } = await import('node:sqlite');
+
+  const tmpDbPath = path.join(os.tmpdir(), `mediaindex-legacy-test-${process.pid}-${Date.now()}.db`);
+  try {
+    const legacyDb = new DatabaseSync(tmpDbPath);
+    legacyDb.exec(`
+      CREATE TABLE films (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        media_type TEXT NOT NULL,
+        titre TEXT NOT NULL,
+        titre_serie TEXT NOT NULL DEFAULT '',
+        saison INTEGER NOT NULL DEFAULT 0,
+        episode INTEGER NOT NULL DEFAULT 0,
+        code_episode TEXT NOT NULL DEFAULT '',
+        annee INTEGER,
+        slug TEXT NOT NULL DEFAULT '',
+        cle_tri TEXT NOT NULL DEFAULT '',
+        tmdb_id TEXT,
+        url_source TEXT NOT NULL UNIQUE,
+        lastmod TEXT,
+        date_ajout TEXT NOT NULL DEFAULT (datetime('now'))
+      );
+      CREATE TABLE lecteurs (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        film_id INTEGER NOT NULL,
+        nom_serveur TEXT NOT NULL,
+        fournisseur TEXT NOT NULL,
+        langue TEXT NOT NULL DEFAULT 'Inconnue',
+        qualite TEXT NOT NULL DEFAULT 'Inconnue',
+        url_iframe TEXT NOT NULL,
+        statut TEXT NOT NULL DEFAULT 'actif',
+        date_verification TEXT NOT NULL DEFAULT (datetime('now'))
+      );
+      CREATE TABLE sitemap_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL, updated_at TEXT NOT NULL DEFAULT (datetime('now')));
+      CREATE TABLE sitemap_entries (url TEXT PRIMARY KEY, lastmod TEXT, discovered_at TEXT NOT NULL DEFAULT (datetime('now')), last_scanned_at TEXT, scan_status TEXT NOT NULL DEFAULT 'pending');
+      CREATE TABLE autopilot_config (id INTEGER PRIMARY KEY CHECK (id = 1), enabled INTEGER NOT NULL DEFAULT 0, interval_minutes INTEGER NOT NULL DEFAULT 60, interval_seconds REAL NOT NULL DEFAULT 3600, concurrency INTEGER NOT NULL DEFAULT 3, delay_ms INTEGER NOT NULL DEFAULT 350, power_plan TEXT NOT NULL DEFAULT 'auto', sitemap_refresh_enabled INTEGER NOT NULL DEFAULT 1, sitemap_urls TEXT NOT NULL DEFAULT '', last_run_at TEXT, next_run_at TEXT, last_status TEXT);
+
+      INSERT INTO films (media_type, titre, url_source) VALUES ('anime', 'Frieren Ep 1', 'https://catalogue.exemple.org/animes/frieren/saison-1-episode-1');
+      INSERT INTO sitemap_entries (url, scan_status) VALUES ('https://catalogue.exemple.org/animes/frieren/saison-1-episode-2', 'pending');
+      INSERT INTO sitemap_meta (key, value) VALUES ('last_discovery_url', 'https://catalogue.exemple.org/sitemap_index.xml'), ('sitemap_discovery_complete', 'true');
+      INSERT INTO autopilot_config (id, enabled, sitemap_urls, last_run_at) VALUES (1, 0, '', NULL);
+    `);
+    legacyDb.close();
+
+    const script = `
+      import { initSchema, getLocalCounts, getAutopilotConfig, getSitemapMetaAll, db } from './server/db.ts';
+      initSchema();
+      console.log(JSON.stringify({
+        counts: getLocalCounts(),
+        ap: getAutopilotConfig(),
+        meta: getSitemapMetaAll()
+      }));
+      db.close();
+    `;
+    const out = execFileSync(process.execPath, ['--import', 'tsx', '--input-type=module', '-e', script], {
+      cwd: process.cwd(),
+      env: {
+        ...process.env,
+        SQLITE_DB_PATH: tmpDbPath,
+        SOURCE_BASE_URL: 'https://miaw.tv/sitemap.xml',
+        AUTO_PILOT_ENABLED: 'true',
+      },
+      encoding: 'utf8',
+    });
+    const jsonLine = out.trim().split('\n').pop() || '{}';
+    const parsed = JSON.parse(jsonLine);
+
+    assert.deepEqual(parsed.counts, { films: 0, lecteurs: 0, sitemap_entries: 0 });
+    assert.equal(parsed.ap.sitemap_urls, 'https://miaw.tv/sitemap.xml');
+    assert.equal(parsed.ap.enabled, true);
+    assert.equal(parsed.meta.last_discovery_url, undefined);
+    assert.equal(parsed.meta.sitemap_discovery_complete, undefined);
+  } finally {
+    for (const suffix of ['', '-wal', '-shm']) {
+      try {
+        fs.unlinkSync(`${tmpDbPath}${suffix}`);
+      } catch {
+        // Ignore cleanup errors
+      }
+    }
+  }
+});

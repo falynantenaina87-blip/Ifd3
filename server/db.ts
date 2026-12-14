@@ -215,6 +215,48 @@ export function initSchema(): void {
     defaultSitemapUrls
   );
 
+  // Purge legacy template placeholder domain (`catalogue.exemple.org`) & obsolete sample fixtures if present in persisted SQLite
+  const legacyCleanedFilms = db
+    .prepare(
+      `DELETE FROM films WHERE url_source LIKE 'https://catalogue.exemple.org/%' OR url_source IN ('demo://film-sample', 'demo://serie-sample', 'demo://anime-sample')`
+    )
+    .run();
+  const legacyCleanedSitemap = db
+    .prepare(`DELETE FROM sitemap_entries WHERE url LIKE 'https://catalogue.exemple.org/%'`)
+    .run();
+  const legacyMetaRow = db
+    .prepare(`SELECT value FROM sitemap_meta WHERE key = 'last_discovery_url'`)
+    .get() as { value?: string } | undefined;
+  const legacyPurged =
+    Boolean(legacyMetaRow?.value?.includes('catalogue.exemple.org')) ||
+    Number(legacyCleanedFilms.changes) > 0 ||
+    Number(legacyCleanedSitemap.changes) > 0;
+  if (legacyPurged) {
+    db.prepare(
+      `DELETE FROM sitemap_meta WHERE key IN ('last_discovery_url', 'last_discovery_at', 'last_discovery_count', 'pending_sub_sitemaps', 'visited_sub_sitemaps', 'sitemap_discovery_complete')`
+    ).run();
+  }
+
+  // Ensure env-configured SOURCE_BASE_URL and AUTO_PILOT_ENABLED apply on first boot even with a pre-existing DB row
+  const existingApRow = db
+    .prepare(`SELECT enabled, sitemap_urls, last_run_at FROM autopilot_config WHERE id = 1`)
+    .get() as { enabled?: number; sitemap_urls?: string; last_run_at?: string | null } | undefined;
+  if (existingApRow) {
+    const envSource = (process.env.SOURCE_BASE_URL || '').trim();
+    const existingUrls = (existingApRow.sitemap_urls || '').trim();
+    const hasLegacyUrl = existingUrls.includes('catalogue.exemple.org');
+    if (!existingUrls || hasLegacyUrl) {
+      db.prepare(`UPDATE autopilot_config SET sitemap_urls = ? WHERE id = 1`).run(
+        envSource || 'https://miaw.tv/sitemap.xml'
+      );
+    }
+    if (defaultEnabled === 1 && !existingApRow.enabled && (!existingApRow.last_run_at || legacyPurged)) {
+      db.prepare(`UPDATE autopilot_config SET enabled = 1 WHERE id = 1`).run();
+    }
+  }
+
+  autopilotConfigCache = null;
+
   // Apply SQLite cache size matching active power profile
   const activeCfg = getAutopilotConfig();
   const activeProfile = resolvePowerProfile(activeCfg.power_plan);
@@ -1440,6 +1482,14 @@ export function saveAutopilotConfig(patch: Partial<AutopilotConfig>): AutopilotC
     patch.last_status ?? null
   );
 
+  const sitemapUrlsChanged =
+    patch.sitemap_urls !== undefined && nextSitemapUrls !== (current.sitemap_urls || '').trim();
+  if (sitemapUrlsChanged) {
+    db.prepare(
+      `DELETE FROM sitemap_meta WHERE key IN ('last_discovery_at', 'last_discovery_url', 'last_discovery_count', 'pending_sub_sitemaps', 'visited_sub_sitemaps', 'sitemap_discovery_complete')`
+    ).run();
+  }
+
   // Dynamically tune SQLite cache for the selected Render plan
   configureSqlitePragmas(clamped.profile.sqliteCacheKb);
   autopilotConfigCache = null;
@@ -1499,11 +1549,12 @@ export function clearNotifications(): void {
   db.prepare('DELETE FROM robot_notifications').run();
 }
 
-// --- Deterministic Seed Data (only when DB is empty & Supabase is not configured) ---
+// --- Deterministic Seed Data (only when DB is empty, Supabase & SOURCE_BASE_URL are not configured) ---
 export function seedDemoCatalogueIfEmpty(): boolean {
   const counts = getLocalCounts();
   if (counts.films > 0 || counts.sitemap_entries > 0) return false;
   if (process.env.SUPABASE_URL && process.env.SUPABASE_SERVICE_ROLE_KEY) return false;
+  if ((process.env.SOURCE_BASE_URL || '').trim()) return false;
   if (process.env.SKIP_DEMO_SEED === 'true') return false;
 
   const demoEntries: Array<{
@@ -1610,7 +1661,7 @@ export function seedDemoCatalogueIfEmpty(): boolean {
   ]);
 
   setSitemapMeta('last_discovery_url', 'https://miaw.tv/sitemap.xml');
-  setSitemapMeta('last_discovery_at', new Date().toISOString());
+  setSitemapMeta('sitemap_discovery_complete', 'false');
   invalidateStatsCache();
   return true;
 }

@@ -269,8 +269,18 @@ export async function hydrateFromSupabase(callbacks: {
     if (!Array.isArray(rows) || rows.length === 0) break;
 
     lastFilmId = Number(rows[rows.length - 1].id);
-    insertHydratedFilmsBatch(rows);
-    filmsLoaded += rows.length;
+    const cleanRows = rows.filter(
+      (r) =>
+        r?.url_source &&
+        !r.url_source.startsWith('https://catalogue.exemple.org/') &&
+        r.url_source !== 'demo://film-sample' &&
+        r.url_source !== 'demo://serie-sample' &&
+        r.url_source !== 'demo://anime-sample'
+    );
+    if (cleanRows.length > 0) {
+      insertHydratedFilmsBatch(cleanRows);
+    }
+    filmsLoaded += cleanRows.length;
     const batchLen = rows.length;
     rows.length = 0; // release reference immediately
 
@@ -302,8 +312,13 @@ export async function hydrateFromSupabase(callbacks: {
     if (!Array.isArray(rows) || rows.length === 0) break;
 
     lastSitemapUrl = rows[rows.length - 1].url;
-    insertSitemapEntriesBatch(rows);
-    sitemapLoaded += rows.length;
+    const cleanSitemapRows = rows.filter(
+      (r) => r?.url && !r.url.startsWith('https://catalogue.exemple.org/')
+    );
+    if (cleanSitemapRows.length > 0) {
+      insertSitemapEntriesBatch(cleanSitemapRows);
+    }
+    sitemapLoaded += cleanSitemapRows.length;
     const batchLen = rows.length;
     rows.length = 0;
 

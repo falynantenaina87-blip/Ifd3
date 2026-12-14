@@ -823,8 +823,11 @@ class RobotManager {
     if (explicit.length > 0) return explicit;
 
     const cfg = getAutopilotConfig();
-    const configured = parseSitemapSourceList([cfg.sitemap_urls, process.env.SOURCE_BASE_URL], { strict });
-    if (configured.length > 0) return configured;
+    const fromCfg = parseSitemapSourceList([cfg.sitemap_urls], { strict });
+    if (fromCfg.length > 0) return fromCfg;
+
+    const fromEnv = parseSitemapSourceList([process.env.SOURCE_BASE_URL], { strict });
+    if (fromEnv.length > 0) return fromEnv;
 
     const meta = getSitemapMetaAll();
     const fromMeta = parseSitemapSourceList([meta.last_discovery_url], { strict: false });
@@ -1580,7 +1583,10 @@ class RobotManager {
     delayMs?: number;
   } = {}): Promise<{ processed: number; saved: number }> {
     const meta = getSitemapMetaAll();
-    const hasSources = this.resolveConfiguredSitemapSources().length > 0;
+    const sources = this.resolveConfiguredSitemapSources();
+    const hasSources = sources.length > 0;
+    const sourcesLabel = sources.join('\n');
+    const sourceChanged = Boolean(hasSources && (meta.last_discovery_url || '').trim() !== sourcesLabel);
     const hasPendingSubSitemaps = (() => {
       try {
         const arr = meta.pending_sub_sitemaps ? JSON.parse(meta.pending_sub_sitemaps) : [];
@@ -1591,13 +1597,17 @@ class RobotManager {
     })();
 
     const counts = getLocalCounts();
-    const incomplete = counts.sitemap_entries === 0 || meta.sitemap_discovery_complete !== 'true' || hasPendingSubSitemaps;
+    const incomplete =
+      sourceChanged ||
+      counts.sitemap_entries === 0 ||
+      meta.sitemap_discovery_complete !== 'true' ||
+      hasPendingSubSitemaps;
 
     if (
       !options.forceRescan &&
       hasSources &&
       incomplete &&
-      (counts.sitemap_entries === 0 || getPendingUrlsCount() < 500 || hasPendingSubSitemaps)
+      (sourceChanged || counts.sitemap_entries === 0 || getPendingUrlsCount() < 500 || hasPendingSubSitemaps)
     ) {
       await this.runSitemapDiscovery();
     }
@@ -2564,11 +2574,13 @@ class RobotManager {
         const counts = getLocalCounts();
         const pendingCount = getPendingUrlsCount();
         const incompleteSitemap = meta.sitemap_discovery_complete !== 'true';
+        const sourceChanged = (meta.last_discovery_url || '').trim() !== sources.join('\n');
 
         const shouldRefresh = shouldRefreshSitemapsOnCycle({
           hasSources: sources.length > 0,
           sitemapEntriesCount: counts.sitemap_entries,
           incompleteSitemap,
+          sourceChanged,
           pendingCount,
           lastDiscoveryAtIso: meta.last_discovery_at || null,
           intervalSeconds: cfgStart.interval_seconds,

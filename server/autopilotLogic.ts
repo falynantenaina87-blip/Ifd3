@@ -69,6 +69,7 @@ export function shouldRefreshSitemapsOnCycle(params: {
   hasSources: boolean;
   sitemapEntriesCount: number;
   incompleteSitemap: boolean;
+  sourceChanged?: boolean;
   pendingCount: number;
   lastDiscoveryAtIso?: string | null;
   nowMs?: number;
@@ -77,7 +78,7 @@ export function shouldRefreshSitemapsOnCycle(params: {
   forceSitemapRefresh?: boolean;
 }): boolean {
   if (!params.hasSources) return false;
-  if (params.forceSitemapRefresh) return true;
+  if (params.forceSitemapRefresh || params.sourceChanged) return true;
   if (params.sitemapEntriesCount === 0 || params.incompleteSitemap) return true;
 
   const nowMs = params.nowMs ?? Date.now();
