@@ -1188,5 +1188,48 @@ test('miaw.tv specialization: film-only sitemap filtering, chunked XML stream pa
   );
 });
 
+test('runSitemapDiscovery reports HTTP 403 Cloudflare blocks clearly and keeps discovery incomplete', async () => {
+  const fs = await import('node:fs');
+  const os = await import('node:os');
+  const path = await import('node:path');
+  const { execFileSync } = await import('node:child_process');
 
-
+  const tmpDbPath = path.join(os.tmpdir(), `mediaindex-cf403-${process.pid}-${Date.now()}.db`);
+  try {
+    const script = `
+      import { initSchema, getSitemapMetaAll, db } from './server/db.ts';
+      import { robotManager } from './server/robots.ts';
+      initSchema();
+      globalThis.fetch = async () => new Response('<html><title>Just a moment...</title></html>', {
+        status: 403,
+        headers: { 'content-type': 'text/html', 'cf-mitigated': 'challenge' },
+      });
+      const res = await robotManager.runSitemapDiscovery('https://miaw.tv/sitemap.xml');
+      const logs = robotManager.getStatus().logs;
+      const meta = getSitemapMetaAll();
+      console.log(JSON.stringify({ res, logs, meta }));
+      db.close();
+    `;
+    const out = execFileSync(process.execPath, ['--import', 'tsx', '--input-type=module', '-e', script], {
+      cwd: process.cwd(),
+      env: { ...process.env, SQLITE_DB_PATH: tmpDbPath },
+      encoding: 'utf8',
+    });
+    const parsed = JSON.parse(out.trim().split('\n').pop() || '{}');
+    assert.equal(parsed.res.blockedStatus, 403);
+    assert.equal(parsed.res.discovered, 0);
+    assert.equal(parsed.meta.sitemap_discovery_complete, 'false');
+    assert.equal(
+      parsed.logs.some((l: { level: string; message: string }) => l.level === 'error' && l.message.includes('HTTP 403')),
+      true
+    );
+  } finally {
+    for (const suffix of ['', '-wal', '-shm']) {
+      try {
+        fs.unlinkSync(`${tmpDbPath}${suffix}`);
+      } catch {
+        // Ignore cleanup errors
+      }
+    }
+  }
+});

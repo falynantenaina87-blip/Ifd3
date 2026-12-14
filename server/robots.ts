@@ -230,8 +230,18 @@ class RobotManager {
   private getSourceHeaders(): Record<string, string> {
     const headers: Record<string, string> = {
       'User-Agent': USER_AGENT,
-      Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+      Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
       'Accept-Language': 'fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7',
+      'Cache-Control': 'no-cache',
+      Pragma: 'no-cache',
+      'Sec-Ch-Ua': '"Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"',
+      'Sec-Ch-Ua-Mobile': '?0',
+      'Sec-Ch-Ua-Platform': '"Windows"',
+      'Sec-Fetch-Dest': 'document',
+      'Sec-Fetch-Mode': 'navigate',
+      'Sec-Fetch-Site': 'none',
+      'Sec-Fetch-User': '?1',
+      'Upgrade-Insecure-Requests': '1',
     };
     const cookie = (process.env.SOURCE_COOKIE || '').trim();
     if (cookie) {
@@ -359,12 +369,20 @@ class RobotManager {
     }
   }
 
+  private lastNotifyAtByTitle = new Map<string, number>();
+
   private async notify(
     level: 'info' | 'warn' | 'error',
     title: string,
     message: string,
     hint: string | null = null
   ): Promise<void> {
+    const now = Date.now();
+    const prev = this.lastNotifyAtByTitle.get(title) ?? 0;
+    if (level !== 'info' && now - prev < 10 * 60_000) {
+      return;
+    }
+    this.lastNotifyAtByTitle.set(title, now);
     addNotification(level, title, message, hint);
     if (level !== 'info') {
       await this.sendWebhookAlert(title, message, hint);
@@ -848,15 +866,30 @@ class RobotManager {
     indexedCount: number;
     newlyAddedCount: number;
     subSitemapsCount: number;
+    contentType?: string;
+    errorDetail?: string;
+    cloudflareBlocked?: boolean;
   }> {
     validateExternalUrl(smUrl);
     const isGzUrl = smUrl.toLowerCase().endsWith('.gz');
     const isMiawSource = isMiawHost(smUrl);
 
     if (isGzUrl) {
-      const { status, buffer } = await this.fetchBufferWithTimeout(smUrl, 30000, 2);
+      const { status, buffer, contentType } = await this.fetchBufferWithTimeout(smUrl, 30000, 2);
       if (status !== 200) {
-        return { status, rawCount: 0, indexedCount: 0, newlyAddedCount: 0, subSitemapsCount: 0 };
+        const snippet = buffer.toString('utf8', 0, Math.min(buffer.length, 300)).replace(/\s+/g, ' ').trim();
+        const cloudflareBlocked =
+          status === 403 || status === 429 || /cloudflare|just a moment|attention required|cf-ray/i.test(snippet);
+        return {
+          status,
+          rawCount: 0,
+          indexedCount: 0,
+          newlyAddedCount: 0,
+          subSitemapsCount: 0,
+          contentType,
+          errorDetail: snippet ? snippet.slice(0, 140) : undefined,
+          cloudflareBlocked,
+        };
       }
       const isGz = buffer[0] === 0x1f && buffer[1] === 0x8b;
       let xmlText = isGz ? await this.gunzipSafe(buffer) : buffer.toString('utf8');
@@ -900,24 +933,88 @@ class RobotManager {
         indexedCount,
         newlyAddedCount,
         subSitemapsCount: parsed.subSitemaps.length,
+        contentType,
       };
     }
 
     // Stream uncompressed XML directly via ReadableStream (O(1) RAM even on 5+ MB sitemaps like miaw.tv)
-    const res = await fetch(smUrl, {
-      headers: this.getSourceHeaders(),
-      redirect: 'follow',
-      signal: AbortSignal.timeout(45000),
-    });
+    let res: Response | null = null;
+    let lastError: unknown = null;
+    for (let attempt = 0; attempt <= 2; attempt++) {
+      try {
+        const baseHeaders = this.getSourceHeaders();
+        const headersToSend: Record<string, string> =
+          attempt === 0
+            ? baseHeaders
+            : {
+                'User-Agent': baseHeaders['User-Agent'],
+                Accept: 'application/xml,text/xml,*/*;q=0.9',
+                'Accept-Language': baseHeaders['Accept-Language'],
+                ...(baseHeaders['Cookie'] ? { Cookie: baseHeaders['Cookie'] } : {}),
+              };
+        res = await fetch(smUrl, {
+          headers: headersToSend,
+          redirect: 'follow',
+          signal: AbortSignal.timeout(45000),
+        });
+        if (
+          (res.status === 403 || res.status === 429 || res.status === 502 || res.status === 503 || res.status === 504) &&
+          attempt < 2 &&
+          !this.stopRequested
+        ) {
+          await res.body?.cancel().catch(() => {});
+          await new Promise((r) => setTimeout(r, 900 * (attempt + 1)));
+          continue;
+        }
+        break;
+      } catch (err) {
+        lastError = err;
+        if (attempt < 2 && !this.stopRequested && this.isTransientNetworkError(err)) {
+          await new Promise((r) => setTimeout(r, 900 * (attempt + 1)));
+          continue;
+        }
+        throw err;
+      }
+    }
+
+    if (!res) {
+      throw lastError instanceof Error ? lastError : new Error('Échec réseau lecture sitemap');
+    }
+
+    const contentType = res.headers.get('content-type') || '';
+    const cfMitigated = (res.headers.get('cf-mitigated') || '').toLowerCase();
 
     if (res.status !== 200 || !res.body) {
-      return { status: res.status, rawCount: 0, indexedCount: 0, newlyAddedCount: 0, subSitemapsCount: 0 };
+      let snippet = '';
+      try {
+        snippet = (await res.text()).slice(0, 400).replace(/\s+/g, ' ').trim();
+      } catch {
+        // Ignore body read failure
+      }
+      const titleMatch = snippet.match(/<title>([^<]{1,100})<\/title>/i);
+      const errorDetail = titleMatch?.[1]?.trim() || snippet.slice(0, 120) || undefined;
+      const cloudflareBlocked =
+        res.status === 403 ||
+        res.status === 429 ||
+        cfMitigated.includes('challenge') ||
+        /cloudflare|just a moment|attention required|enable javascript and cookies/i.test(snippet);
+      return {
+        status: res.status,
+        rawCount: 0,
+        indexedCount: 0,
+        newlyAddedCount: 0,
+        subSitemapsCount: 0,
+        contentType,
+        errorDetail,
+        cloudflareBlocked,
+      };
     }
 
     let rawCount = 0;
     let indexedCount = 0;
     let newlyAddedCount = 0;
     let subSitemapsCount = 0;
+    let headSnippet = '';
     const subSitemapsCollected: string[] = [];
     const miawBatch: Array<{ url: string; lastmod: string | null }> = [];
     const genericEntries: Array<{ url: string; lastmod: string | null }> = [];
@@ -972,14 +1069,23 @@ class RobotManager {
       const { value, done } = await reader.read();
       if (done) break;
       if (value && value.byteLength > 0) {
-        parser.push(decoder.decode(value, { stream: true }));
+        const chunkText = decoder.decode(value, { stream: true });
+        if (headSnippet.length < 400) {
+          headSnippet += chunkText.slice(0, 400 - headSnippet.length);
+        }
+        parser.push(chunkText);
       }
       while (miawBatch.length >= 500) {
         await flushBatch(miawBatch.splice(0, 500));
       }
     }
     const trailing = decoder.decode();
-    if (trailing) parser.push(trailing);
+    if (trailing) {
+      if (headSnippet.length < 400) {
+        headSnippet += trailing.slice(0, 400 - headSnippet.length);
+      }
+      parser.push(trailing);
+    }
     parser.end();
 
     for (const sub of prioritizeAndFilterSubSitemaps(subSitemapsCollected)) {
@@ -1002,17 +1108,31 @@ class RobotManager {
       filtered.length = 0;
     }
 
+    const cleanHead = headSnippet.replace(/\s+/g, ' ').trim();
+    const cloudflareBlocked =
+      rawCount === 0 &&
+      subSitemapsCount === 0 &&
+      (cfMitigated.includes('challenge') ||
+        /cloudflare|just a moment|attention required|enable javascript and cookies/i.test(cleanHead));
+
     return {
       status: res.status,
       rawCount,
       indexedCount,
       newlyAddedCount,
       subSitemapsCount,
+      contentType,
+      errorDetail: rawCount === 0 && subSitemapsCount === 0 && cleanHead ? cleanHead.slice(0, 120) : undefined,
+      cloudflareBlocked,
     };
   }
 
   // --- Robot 1: Sitemap Discovery (Resumable & Streamed per sub-sitemap for 512 MB RAM safety) ---
-  public async runSitemapDiscovery(baseUrlInput?: string): Promise<{ discovered: number; newlyAdded: number }> {
+  public async runSitemapDiscovery(baseUrlInput?: string): Promise<{
+    discovered: number;
+    newlyAdded: number;
+    blockedStatus?: number;
+  }> {
     if (this.running) throw new Error('Un robot est déjà en cours d’exécution.');
 
     const meta = getSitemapMetaAll();
@@ -1150,6 +1270,7 @@ class RobotManager {
       }
 
       let processedSitemaps = 0;
+      let blockedStatus: number | undefined;
 
       if (queue.length === 0 && visitedSitemaps.size === 0) {
         this.log('warn', 'sitemap', 'Aucun sitemap XML standard trouvé — bascule sur la découverte HTML du catalogue.');
@@ -1182,11 +1303,51 @@ class RobotManager {
           });
 
           if (streamOutcome.status !== 200) {
-            if (streamOutcome.status === 429 || streamOutcome.status >= 500) {
-              failedSubs.push(smUrl);
-            }
+            failedSubs.push(smUrl);
             processedSitemaps++;
+            const detailSuffix = streamOutcome.errorDetail ? ` (${streamOutcome.errorDetail})` : '';
+            this.log(
+              'error',
+              'sitemap',
+              `Échec lecture sitemap ${smUrl} : HTTP ${streamOutcome.status}${detailSuffix}.`
+            );
+            if (streamOutcome.status === 403 || streamOutcome.status === 429 || streamOutcome.cloudflareBlocked) {
+              blockedStatus = streamOutcome.status;
+              await this.notify(
+                'error',
+                `Blocage HTTP ${streamOutcome.status} sur le sitemap`,
+                `Le serveur n’a pas pu accéder à ${smUrl} (HTTP ${streamOutcome.status}${detailSuffix}).`,
+                'Si Cloudflare bloque Render, ouvrez https://miaw.tv/sitemap.xml dans votre navigateur, enregistrez le fichier XML puis importez-le via « Import XML / JSON ».'
+              );
+            }
             continue;
+          }
+
+          if (streamOutcome.rawCount === 0 && streamOutcome.subSitemapsCount === 0) {
+            if (streamOutcome.cloudflareBlocked) {
+              failedSubs.push(smUrl);
+              blockedStatus = 403;
+              this.log(
+                'error',
+                'sitemap',
+                `Challenge Cloudflare détecté sur ${smUrl} (${streamOutcome.contentType || 'HTML'}) : aucune URL XML lue.`
+              );
+              await this.notify(
+                'error',
+                'Challenge Cloudflare sur le sitemap',
+                `Cloudflare a renvoyé une page de vérification à la place du XML sur ${smUrl}.`,
+                'Téléchargez https://miaw.tv/sitemap.xml depuis votre navigateur et importez-le via « Import XML / JSON ».'
+              );
+              processedSitemaps++;
+              continue;
+            }
+            if (streamOutcome.contentType && !/xml|text\/plain/i.test(streamOutcome.contentType)) {
+              this.log(
+                'warn',
+                'sitemap',
+                `Réponse inattendue sur ${smUrl} (${streamOutcome.contentType}) : ${streamOutcome.errorDetail || 'contenu vide'}`
+              );
+            }
           }
 
           totalRaw += streamOutcome.rawCount;
@@ -1292,11 +1453,11 @@ class RobotManager {
             ? ` (${failedSubs.length} sous-sitemap(s) en attente de reprise)`
             : '';
       this.log(
-        'success',
+        totalRaw === 0 && failedSubs.length > 0 ? 'warn' : 'success',
         'sitemap',
         `Découverte terminée : ${totalNewlyAdded} nouvelle(s) URL(s) détectée(s) (${totalInserted} indexables, ${totalRaw} brutes)${suffix}.`
       );
-      return { discovered: totalInserted, newlyAdded: totalNewlyAdded };
+      return { discovered: totalInserted, newlyAdded: totalNewlyAdded, ...(blockedStatus ? { blockedStatus } : {}) };
     } finally {
       // Allow failed sub-sitemaps to be retried on resume
       for (const fUrl of failedSubs) {
@@ -2591,6 +2752,15 @@ class RobotManager {
         if (shouldRefresh) {
           const discRes = await this.runSitemapDiscovery();
           newlyDiscoveredInSitemaps = discRes.newlyAdded;
+          if (discRes.blockedStatus && counts.sitemap_entries === 0 && newlyDiscoveredInSitemaps === 0) {
+            hadErrorOrInterrupt = true;
+            const cooldownMs = Math.max(60_000, Math.round(cfgStart.interval_seconds * 1000));
+            saveAutopilotConfig({
+              last_status: `Sitemap bloqué (HTTP ${discRes.blockedStatus})`,
+              next_run_at: new Date(Date.now() + cooldownMs).toISOString(),
+            });
+            return;
+          }
         } else {
           const lastDiscMs = meta.last_discovery_at ? Date.parse(meta.last_discovery_at) : 0;
           const minsAgo = lastDiscMs ? Math.max(0, Math.round((Date.now() - lastDiscMs) / 60_000)) : 0;

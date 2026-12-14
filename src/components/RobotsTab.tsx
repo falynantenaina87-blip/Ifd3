@@ -311,11 +311,29 @@ export function RobotsTab({
     setImportFeedback(null);
     try {
       const text = await file.text();
-      const parsed = JSON.parse(text);
-      const data = await postAction('/api/robots/sitemap/import', { entries: parsed });
-      setImportFeedback(`${data.imported} URL(s) importée(s).`);
+      const trimmed = text.trim();
+      if (file.name.toLowerCase().endsWith('.xml') || trimmed.startsWith('<')) {
+        setActionError(null);
+        const res = await fetch('/api/robots/sitemap/import-xml', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/xml' },
+          body: text,
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          throw new Error(data.error || `Erreur HTTP ${res.status}`);
+        }
+        onRefresh();
+        setImportFeedback(
+          `${data.imported} film(s) importé(s) (${data.newlyAdded ?? data.imported} nouveau(x)).`
+        );
+      } else {
+        const parsed = JSON.parse(text);
+        const data = await postAction('/api/robots/sitemap/import', { entries: parsed });
+        setImportFeedback(`${data.imported} URL(s) importée(s).`);
+      }
     } catch (err) {
-      setImportFeedback(err instanceof Error ? err.message : 'Fichier JSON invalide.');
+      setImportFeedback(err instanceof Error ? err.message : 'Fichier XML ou JSON invalide.');
     } finally {
       if (fileInputRef.current) fileInputRef.current.value = '';
     }
@@ -824,11 +842,11 @@ export function RobotsTab({
 
               <label className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-slate-700 px-3 py-2 text-xs font-medium text-slate-200 hover:bg-slate-800">
                 <Upload className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Import JSON</span>
+                <span>Import XML / JSON</span>
                 <input
                   ref={fileInputRef}
                   type="file"
-                  accept="application/json,.json"
+                  accept="application/json,.json,application/xml,text/xml,.xml"
                   onChange={handleImportSitemapFile}
                   className="sr-only"
                 />

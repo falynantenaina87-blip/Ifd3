@@ -11,6 +11,7 @@ import {
   getZeroLecteursSummary,
   initSchema,
   insertSitemapEntriesBatch,
+  insertSitemapEntriesBatchDetailed,
   isUrlAlreadyInFilmsWithLecteurs,
   iterateFlatLinksForExport,
   iterateGroupedFilmsForExport,
@@ -19,14 +20,17 @@ import {
   queryCatalogue,
   saveAutopilotConfig,
   seedDemoCatalogueIfEmpty,
+  setSitemapMeta,
 } from './server/db.ts';
 import { robotManager } from './server/robots.ts';
 import {
   fetchRemoteZeroLecteurFilms,
   getSupabaseConfig,
   getSupabaseSchemaSql,
+  pushSitemapBatchToSupabase,
   testSupabaseConnection,
 } from './server/supabase.ts';
+import { createSitemapXmlStreamParser, filterSitemapEntries, isMiawFilmUrl } from './server/extractor.ts';
 import { isDemoUrl, validateExternalUrl } from './server/normalizer.ts';
 import { DEMO_FIXTURES } from './server/demoFixtures.ts';
 import { normalizePlanTier, resolvePowerProfile } from './server/power.ts';
@@ -197,6 +201,85 @@ app.post('/api/robots/sitemap/import', (req, res) => {
     res.status(400).json({ error: err instanceof Error ? err.message : 'Erreur import JSON.' });
   }
 });
+
+app.post(
+  '/api/robots/sitemap/import-xml',
+  express.text({ type: ['application/xml', 'text/xml', 'text/plain'], limit: '25mb' }),
+  async (req, res) => {
+    try {
+      const xmlText = typeof req.body === 'string' ? req.body : '';
+      if (!xmlText.trim() || !xmlText.includes('<loc>')) {
+        res.status(400).json({ error: 'Fichier XML sitemap invalide (aucune balise <loc> détectée).' });
+        return;
+      }
+
+      const rawEntries: Array<{ url: string; lastmod: string | null }> = [];
+      let isMiawXml = false;
+      const parser = createSitemapXmlStreamParser('https://miaw.tv/sitemap.xml', {
+        onEntry: (entry) => {
+          if (!isMiawXml && /^https?:\/\/(?:www\.)?miaw\.tv\//i.test(entry.url)) {
+            isMiawXml = true;
+          }
+          rawEntries.push(entry);
+        },
+      });
+      parser.push(xmlText);
+      parser.end();
+
+      const filtered = isMiawXml
+        ? rawEntries.filter((e) => isMiawFilmUrl(e.url))
+        : filterSitemapEntries(rawEntries);
+
+      const seen = new Set<string>();
+      const unique: Array<{ url: string; lastmod: string | null }> = [];
+      for (const e of filtered) {
+        if (!seen.has(e.url)) {
+          seen.add(e.url);
+          unique.push(e);
+        }
+      }
+
+      let imported = 0;
+      let newlyAdded = 0;
+      const newEntriesForSupabase: Array<{ url: string; lastmod: string | null }> = [];
+      for (let i = 0; i < unique.length; i += 500) {
+        const chunk = unique.slice(i, i + 500);
+        const batchRes = insertSitemapEntriesBatchDetailed(chunk);
+        imported += batchRes.processed;
+        newlyAdded += batchRes.newlyInserted;
+        if (batchRes.newEntries.length > 0) {
+          newEntriesForSupabase.push(...batchRes.newEntries);
+        }
+      }
+
+      if (isMiawXml) {
+        setSitemapMeta('last_discovery_url', 'https://miaw.tv/sitemap.xml');
+        setSitemapMeta('last_discovery_at', new Date().toISOString());
+        setSitemapMeta('last_discovery_count', String(newlyAdded));
+        setSitemapMeta('sitemap_discovery_complete', 'true');
+      }
+
+      if (getSupabaseConfig().configured && newEntriesForSupabase.length > 0) {
+        void pushSitemapBatchToSupabase(newEntriesForSupabase).catch((err) => {
+          robotManager.log(
+            'warn',
+            'sitemap',
+            `Synchro Supabase différée après import XML : ${err instanceof Error ? err.message : 'erreur'}`
+          );
+        });
+      }
+
+      robotManager.log(
+        'success',
+        'sitemap',
+        `Import XML sitemap : ${imported} film(s) retenu(s) (${newlyAdded} nouveau(x)) sur ${rawEntries.length} URL(s).`
+      );
+      res.json({ imported, newlyAdded, rawCount: rawEntries.length });
+    } catch (err) {
+      res.status(400).json({ error: err instanceof Error ? err.message : 'Erreur import XML.' });
+    }
+  }
+);
 
 // Robot 2: Multi-Player Extractor
 app.post('/api/robots/extractor/start', (req, res) => {
