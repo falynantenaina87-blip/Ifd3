@@ -1,0 +1,1589 @@
+{
+  "inspector": "VidGrab AI Site Inspector v2",
+  "anonymized": true,
+  "eventsCount": 260,
+  "hostsLegend": {
+    "source1.test": "site_source",
+    "embed1-okru.test": "lecteur_ou_cdn",
+    "host2.test": "lecteur_ou_cdn",
+    "host3.test": "lecteur_ou_cdn",
+    "host4.test": "lecteur_ou_cdn",
+    "host5.test": "lecteur_ou_cdn",
+    "host6.test": "lecteur_ou_cdn",
+    "host7.test": "lecteur_ou_cdn",
+    "host8.test": "lecteur_ou_cdn",
+    "host9.test": "lecteur_ou_cdn",
+    "host10.test": "lecteur_ou_cdn",
+    "host11.test": "lecteur_ou_cdn",
+    "host12.test": "lecteur_ou_cdn",
+    "host13.test": "lecteur_ou_cdn",
+    "embed14-uqload.test": "lecteur_ou_cdn",
+    "host15.test": "lecteur_ou_cdn",
+    "host16.test": "lecteur_ou_cdn",
+    "host17.test": "lecteur_ou_cdn",
+    "host18.test": "lecteur_ou_cdn",
+    "host19.test": "lecteur_ou_cdn"
+  },
+  "events": [
+    {
+      "time": "08:27:51.021",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/blink\/v\/eyJraW5kIjoibW92aWUiLCJ0bWRiSWQiOjY3MSwibGFuZ3VhZ2UiOiJ2ZiIsImV4cGlyZXNBdCI6MTc5NzIzMzI3MSwibm9uY2UiOiJzaURjQ2xUZDZSWSIsIm5ldCI6IjZyS1M4T3QxS3VWUWpJeVkifQ.PZ5ghRidu2VdOO-M2QkMcRJpTCec4SumkpF7FSe7dUg"
+    },
+    {
+      "time": "08:27:51.030",
+      "category": "API",
+      "summary": "fetch GET \/api\/blink\/codec\/eyJraW5kIjoibW92aWUiLCJ0bWRiSWQiOjY3MSwibGFuZ3VhZ2UiOiJ2ZiIsImV4cGlyZXNBdCI6MTc5NzIzMzI3MSwibm9uY2UiOiJzaURjQ2xUZDZSWSIsIm5",
+      "details": "\/api\/blink\/codec\/eyJraW5kIjoibW92aWUiLCJ0bWRiSWQiOjY3MSwibGFuZ3VhZ2UiOiJ2ZiIsImV4cGlyZXNBdCI6MTc5NzIzMzI3MSwibm9uY2UiOiJzaURjQ2xUZDZSWSIsIm5ldCI6IjZyS1M4T3QxS3VWUWpJeVkifQ.PZ5ghRidu2VdOO-M2QkMcRJpTCec4SumkpF7FSe7dUg"
+    },
+    {
+      "time": "08:27:51.033",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/blink\/codec\/eyJraW5kIjoibW92aWUiLCJ0bWRiSWQiOjY3MSwibGFuZ3VhZ2UiOiJ2ZiIsImV4cGlyZXNBdCI6MTc5NzIzMzI3MSwibm9uY2UiOiJzaURjQ2xUZDZSWSIsIm5ldCI6IjZyS1M4T3QxS3VWUWpJeVkifQ.PZ5ghRidu2VdOO-M2QkMcRJpTCec4SumkpF7FSe7dUg"
+    },
+    {
+      "time": "08:27:51.086",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/atr?ns=yt&el=embedded&cpn=rtNGQ4z6btAAhgqe&ver=2&cmt=3.18&fmt=247&fs=0&rt=4.867&euri=https:\/\/miaw.tv\/&lact=4918&cl=1039592811&mos=1&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&autoplay=1&epm=1&hl=fr_FR&cr=US&len=141&fexp=<len:580>&afmt=251&muted=1&conn=7&cc=a.fr&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&plid=AAZikU1S_J70lOR8&vm=<len:219>"
+    },
+    {
+      "time": "08:27:51.194",
+      "category": "DOM",
+      "summary": "Structure \/film\/harry-potter-a-lecole-des-sorciers",
+      "details": "{\"reason\":\"page_finished\",\"path\":\"\/film\/harry-potter-a-lecole-des-sorciers\",\"cf\":false,\"forms\":[],\"selects\":[],\"linksCount\":9,\"linksSample\":[{\"text\":\"Animés\",\"href\":\"\/animes\"},{\"text\":\"Catalogue\",\"href\":\"\/catalogue\"},{\"text\":\"Animés\",\"href\":\"\/animes\"},{\"text\":\"Animés\",\"href\":\"\/animes\"},{\"text\":\"Catalogue\",\"href\":\"\/catalogue\"}],\"iframes\":[{\"id\":\"\",\"cls\":\"\",\"src\":\"https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0\"}],\"jsVars\":[]}"
+    },
+    {
+      "time": "08:27:51.422",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:27:52.421",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=3&alr=yes"
+    },
+    {
+      "time": "08:27:53.421",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:27:53.575",
+      "category": "SNIFF",
+      "summary": "Flux MP4 capturé (Auto)",
+      "details": "https:\/\/source1.test\/api\/blink\/v\/eyJraW5kIjoibW92aWUiLCJ0bWRiSWQiOjY3MSwibGFuZ3VhZ2UiOiJ2ZiIsImV4cGlyZXNBdCI6MTc5NzIzMzI3MSwibm9uY2UiOiJzaURjQ2xUZDZSWSIsIm5ldCI6IjZyS1M4T3QxS3VWUWpJeVkifQ.PZ5ghRidu2VdOO-M2QkMcRJpTCec4SumkpF7FSe7dUg"
+    },
+    {
+      "time": "08:27:54.554",
+      "category": "SNIFF",
+      "summary": "Flux MP4 capturé (Auto)",
+      "details": "https:\/\/host3.test\/series\/VF\/Harry-Potter-A-L-Ecole-Des-Sorciers\/S01\/harry-potter-a-l-ecole-des-sorciers-S01-E01.mp4?ff=1797240473.KTT1YTI_Zp0tupoL3C1es9aN"
+    },
+    {
+      "time": "08:27:54.639",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/player\/quality"
+    },
+    {
+      "time": "08:27:54.659",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/player\/event"
+    },
+    {
+      "time": "08:27:55.428",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:27:55.440",
+      "category": "API",
+      "summary": "fetch POST \/api\/watch-time",
+      "details": "\/api\/watch-time"
+    },
+    {
+      "time": "08:27:55.445",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/watch-time"
+    },
+    {
+      "time": "08:27:56.427",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/watchtime?ns=yt&el=embedded&cpn=rtNGQ4z6btAAhgqe&ver=2&cmt=8.531&fmt=247&fs=0&rt=10.221&euri=https:\/\/miaw.tv\/&lact=10271&cl=1039592811&state=playing&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&autoplay=1&hl=fr_FR&cr=US&len=141&rtn=20&afmt=251&idpj=-2&ldpj=-24&rti=10&size=1920:1080:2.5&inview=0&st=0&et=8.531&muted=1&conn=7&cc=a.fr&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&plid=AAZikU1S_J70lOR8&referrer=<len:203>&of=NEutGPB_dWExsIqVMM98zQ&vm=<len:219>"
+    },
+    {
+      "time": "08:27:56.448",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rtNGQ4z6btAAhgqe&el=embedded&ns=yt&fexp=<len:580>&cl=1039592811&seq=2&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&event=streamingstats&plid=AAZikU1S_J70lOR8&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&cfs=1.410:a.fr:::s&bwm=<len:39>&bwe=1.647:1771160,10.225:3101795&bat=1.647:0.72:0,10.225:0.72:0&cmt=1.647:0.042,2.579:0.892,10.225:8.545&bh=1.647:10.677,10.225:23.621&vps=1.647:PL,10.225:PL&user_intent=0.022&df=10.225:0&qclc=ChBydE5HUTR6NmJ0QUFoZ3FlEAI"
+    },
+    {
+      "time": "08:27:57.417",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:27:59.433",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:27:59.574",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=4&alr=yes"
+    },
+    {
+      "time": "08:27:59.908",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=5&alr=yes"
+    },
+    {
+      "time": "08:28:00.639",
+      "category": "CLICK",
+      "summary": "Clic button.group\/pill.flex \"lecteur sha\"",
+      "details": "\/film\/harry-potter-a-lecole-des-sorciers"
+    },
+    {
+      "time": "08:28:00.666",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/iframe\/jFdo9AcEa4"
+    },
+    {
+      "time": "08:28:01.523",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:01.736",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host5.test\/ajax\/libs\/jquery\/3.5.1\/jquery.min.js"
+    },
+    {
+      "time": "08:28:01.746",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host6.test\/ajax\/libs\/videojs-contrib-hls\/3.0.2\/videojs-contrib-hls.js?_=1496850054232"
+    },
+    {
+      "time": "08:28:02.787",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=6&alr=yes"
+    },
+    {
+      "time": "08:28:03.627",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:04.558",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host4.test\/iframe\/jFdo9AcEa4"
+    },
+    {
+      "time": "08:28:04.902",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host7.test\/utils\/xapi\/multi-sync.html?p=19564_2&endpoint=us-east&gdpr=0"
+    },
+    {
+      "time": "08:28:04.907",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host8.test\/?gdpr=0&gdpr_consent=null&us_privacy=null&r=<len:153>"
+    },
+    {
+      "time": "08:28:04.922",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host9.test\/AdServer\/js\/user_sync.html?p=156592&predirect=<len:146>&gdpr=0"
+    },
+    {
+      "time": "08:28:04.935",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host10.test\/sync-iframe?gdpr=0&gdpr_consent=null&redirect=<len:126>"
+    },
+    {
+      "time": "08:28:04.940",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host11.test\/api\/sync?callerId=6&nwid=3630&gdpr=0&gdpr_consent=null&url=<len:118>"
+    },
+    {
+      "time": "08:28:04.947",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host12.test\/getuid\/12991?gdpr=0&gdpr_consent=null&us_privacy=null&r=<len:145>"
+    },
+    {
+      "time": "08:28:04.968",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host13.test\/api\/1.0\/id5-api.js"
+    },
+    {
+      "time": "08:28:05.710",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:05.853",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (Auto)",
+      "details": "https:\/\/host4.test\/files\/aa\/fLXCPf4EDtrpUp7i1qR0xaFKzOkLtvQJgOl.m3u8"
+    },
+    {
+      "time": "08:28:06.092",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=7&alr=yes"
+    },
+    {
+      "time": "08:28:06.209",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/watchtime?ns=yt&el=embedded&cpn=rtNGQ4z6btAAhgqe&ver=2&cmt=18.313&fmt=247&fs=0&rt=20.001&euri=https:\/\/miaw.tv\/&lact=20052&cl=1039592811&state=playing&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&autoplay=1&hl=fr_FR&cr=US&len=141&rtn=30&afmt=251&idpj=-2&ldpj=-24&rti=20&size=1920:1080:2.5&inview=0&st=8.531&et=18.313&muted=1&conn=7&cc=a.fr&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&plid=AAZikU1S_J70lOR8&referrer=<len:203>&of=NEutGPB_dWExsIqVMM98zQ&vm=<len:219>"
+    },
+    {
+      "time": "08:28:06.232",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rtNGQ4z6btAAhgqe&el=embedded&ns=yt&fexp=<len:580>&cl=1039592811&seq=3&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&event=streamingstats&plid=AAZikU1S_J70lOR8&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&vps=20.028:PL&bwm=20.028:2155099:0.747&bwe=20.028:3665350&bat=20.028:0.72:0&cmt=20.028:18.343&bh=20.028:35.047&qclc=ChBydE5HUTR6NmJ0QUFoZ3FlEAM"
+    },
+    {
+      "time": "08:28:06.650",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host4.test\/iframe\/jFdo9AcEa4"
+    },
+    {
+      "time": "08:28:06.779",
+      "category": "API",
+      "summary": "fetch POST \/api\/watch-time",
+      "details": "\/api\/watch-time"
+    },
+    {
+      "time": "08:28:06.785",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/watch-time"
+    },
+    {
+      "time": "08:28:07.814",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:08.752",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/host4.test\/iframe\/jFdo9AcEa4"
+    },
+    {
+      "time": "08:28:08.767",
+      "category": "CLICK",
+      "summary": "Clic button.group\/pill.flex \"lecteur uqload\"",
+      "details": "\/film\/harry-potter-a-lecole-des-sorciers"
+    },
+    {
+      "time": "08:28:08.810",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed14-uqload.test\/embed-zzx3k5updwey.html"
+    },
+    {
+      "time": "08:28:09.939",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:10.675",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed14-uqload.test\/embed-zzx3k5updwey.html"
+    },
+    {
+      "time": "08:28:11.005",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host6.test\/ajax\/libs\/jquery\/3.7.1\/jquery.min.js?uq=1797226090995"
+    },
+    {
+      "time": "08:28:12.016",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:12.572",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=8&alr=yes"
+    },
+    {
+      "time": "08:28:12.775",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed14-uqload.test\/embed-zzx3k5updwey.html"
+    },
+    {
+      "time": "08:28:13.530",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (360p)",
+      "details": "https:\/\/embed14-uqload.test\/hls2\/01\/05200\/zzx3k5updwey_n\/index-v1-a1.m3u8?t=<len:43>&s=1797226090&e=14400&v=1858802&i=0.0&sp=0"
+    },
+    {
+      "time": "08:28:14.121",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:14.364",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (Auto)",
+      "details": "https:\/\/embed14-uqload.test\/hls2\/01\/05200\/zzx3k5updwey_n\/index-v1-a1.m3u8?t=<len:43>&s=1797226090&e=14400&v=1858802&i=0.0&sp=0"
+    },
+    {
+      "time": "08:28:14.974",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed14-uqload.test\/embed-zzx3k5updwey.html"
+    },
+    {
+      "time": "08:28:15.013",
+      "category": "API",
+      "summary": "fetch POST \/api\/watch-time",
+      "details": "\/api\/watch-time"
+    },
+    {
+      "time": "08:28:15.018",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/watch-time"
+    },
+    {
+      "time": "08:28:16.226",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/watchtime?ns=yt&el=embedded&cpn=rtNGQ4z6btAAhgqe&ver=2&cmt=28.334&fmt=247&fs=0&rt=30.021&euri=https:\/\/miaw.tv\/&lact=30072&cl=1039592811&state=playing&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&autoplay=1&hl=fr_FR&cr=US&len=141&rtn=48&afmt=251&idpj=-2&ldpj=-24&rti=30&size=1920:1080:2.5&inview=0&st=18.313&et=28.334&muted=1&conn=7&cc=a.fr&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&plid=AAZikU1S_J70lOR8&referrer=<len:203>&of=NEutGPB_dWExsIqVMM98zQ&vm=<len:219>"
+    },
+    {
+      "time": "08:28:16.236",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:16.258",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rtNGQ4z6btAAhgqe&el=embedded&ns=yt&fexp=<len:580>&cl=1039592811&seq=4&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&event=streamingstats&plid=AAZikU1S_J70lOR8&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&vps=30.055:PL&bwm=30.055:1552985:0.429&bwe=30.055:3723154&bat=30.055:0.72:0&cmt=30.055:28.370&bh=30.055:41.060&qclc=ChBydE5HUTR6NmJ0QUFoZ3FlEAQ"
+    },
+    {
+      "time": "08:28:16.963",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=9&alr=yes"
+    },
+    {
+      "time": "08:28:16.988",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed14-uqload.test\/embed-zzx3k5updwey.html"
+    },
+    {
+      "time": "08:28:17.150",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=10&alr=yes"
+    },
+    {
+      "time": "08:28:17.231",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host15.test\/api\/v1\/p\/p.gif?p=<len:1520>&s=<len:74>"
+    },
+    {
+      "time": "08:28:17.239",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host15.test\/api\/v1\/p\/p.gif?p=<len:1520>&r=1&s=<len:74>&w=t"
+    },
+    {
+      "time": "08:28:17.314",
+      "category": "SNIFF",
+      "summary": "Flux MP4 capturé (720p)",
+      "details": "https:\/\/host15.test\/l8c7YTiK6JHH-Q4MaqEt7Q==,1797226156\/videos\/b\/5\/91fdd720cef175bb4fc5381cee114a1c64b5de\/440x250.mp4"
+    },
+    {
+      "time": "08:28:17.379",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed14-uqload.test\/embed-zzx3k5updwey.html"
+    },
+    {
+      "time": "08:28:18.327",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:19.484",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed14-uqload.test\/embed-zzx3k5updwey.html"
+    },
+    {
+      "time": "08:28:20.434",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:21.543",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed14-uqload.test\/embed-zzx3k5updwey.html"
+    },
+    {
+      "time": "08:28:22.525",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:22.833",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=11&alr=yes"
+    },
+    {
+      "time": "08:28:23.323",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed14-uqload.test\/embed-zzx3k5updwey.html"
+    },
+    {
+      "time": "08:28:24.626",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:25.397",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed14-uqload.test\/embed-zzx3k5updwey.html"
+    },
+    {
+      "time": "08:28:26.255",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rtNGQ4z6btAAhgqe&el=embedded&ns=yt&fexp=<len:580>&cl=1039592811&seq=5&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&event=streamingstats&plid=AAZikU1S_J70lOR8&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&vps=40.052:PL&bwm=40.052:1017273:0.561&bwe=40.052:3749525&bat=40.052:0.72:0&cmt=40.052:38.367&bh=40.052:52.662&qclc=ChBydE5HUTR6NmJ0QUFoZ3FlEAU"
+    },
+    {
+      "time": "08:28:26.326",
+      "category": "CLICK",
+      "summary": "Clic button.group\/pill.flex \"lecteur uqload 2\"",
+      "details": "\/film\/harry-potter-a-lecole-des-sorciers"
+    },
+    {
+      "time": "08:28:26.354",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed14-uqload.test\/embed-t4qoxo5dvhgh.html"
+    },
+    {
+      "time": "08:28:26.724",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:26.903",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host6.test\/ajax\/libs\/jquery\/3.7.1\/jquery.min.js?uq=1797226106894"
+    },
+    {
+      "time": "08:28:27.258",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed14-uqload.test\/embed-t4qoxo5dvhgh.html"
+    },
+    {
+      "time": "08:28:27.793",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=12&alr=yes"
+    },
+    {
+      "time": "08:28:28.821",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:29.273",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed14-uqload.test\/embed-t4qoxo5dvhgh.html"
+    },
+    {
+      "time": "08:28:30.245",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (360p)",
+      "details": "https:\/\/embed14-uqload.test\/hls2\/01\/04580\/t4qoxo5dvhgh_n\/index-v1-a1.m3u8?t=<len:43>&s=1797226107&e=14400&v=1860220&i=0.0&sp=0"
+    },
+    {
+      "time": "08:28:30.271",
+      "category": "API",
+      "summary": "fetch POST \/api\/watch-time",
+      "details": "\/api\/watch-time"
+    },
+    {
+      "time": "08:28:30.276",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/watch-time"
+    },
+    {
+      "time": "08:28:30.944",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:31.013",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (Auto)",
+      "details": "https:\/\/embed14-uqload.test\/hls2\/01\/04580\/t4qoxo5dvhgh_n\/index-v1-a1.m3u8?t=<len:43>&s=1797226107&e=14400&v=1860220&i=0.0&sp=0"
+    },
+    {
+      "time": "08:28:31.378",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed14-uqload.test\/embed-t4qoxo5dvhgh.html"
+    },
+    {
+      "time": "08:28:32.794",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed14-uqload.test\/embed-t4qoxo5dvhgh.html"
+    },
+    {
+      "time": "08:28:33.047",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:33.623",
+      "category": "CLICK",
+      "summary": "Clic button.group\/pill.flex \"lecteur uqload 3\"",
+      "details": "\/film\/harry-potter-a-lecole-des-sorciers"
+    },
+    {
+      "time": "08:28:33.652",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed14-uqload.test\/embed-oxe4b4hanr58.html"
+    },
+    {
+      "time": "08:28:34.045",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=13&alr=yes"
+    },
+    {
+      "time": "08:28:34.122",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host6.test\/ajax\/libs\/jquery\/3.7.1\/jquery.min.js?uq=1797226114117"
+    },
+    {
+      "time": "08:28:34.240",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/watchtime?ns=yt&el=embedded&cpn=rtNGQ4z6btAAhgqe&ver=2&cmt=46.351&fmt=247&fs=0&rt=48.039&euri=https:\/\/miaw.tv\/&lact=48090&cl=1039592811&state=playing&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&autoplay=1&hl=fr_FR&cr=US&len=141&rtn=88&afmt=251&idpj=-2&ldpj=-24&rti=48&size=1920:1080:2.5&inview=0&st=28.334&et=46.351&muted=1&conn=7&cc=a.fr&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&plid=AAZikU1S_J70lOR8&referrer=<len:203>&of=NEutGPB_dWExsIqVMM98zQ&vm=<len:219>"
+    },
+    {
+      "time": "08:28:34.347",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=14&alr=yes"
+    },
+    {
+      "time": "08:28:34.373",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed14-uqload.test\/embed-oxe4b4hanr58.html"
+    },
+    {
+      "time": "08:28:35.130",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:35.612",
+      "category": "API",
+      "summary": "fetch POST \/api\/watch-time",
+      "details": "\/api\/watch-time"
+    },
+    {
+      "time": "08:28:35.619",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/watch-time"
+    },
+    {
+      "time": "08:28:36.189",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed14-uqload.test\/embed-oxe4b4hanr58.html"
+    },
+    {
+      "time": "08:28:36.234",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rtNGQ4z6btAAhgqe&el=embedded&ns=yt&fexp=<len:580>&cl=1039592811&seq=6&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&event=streamingstats&plid=AAZikU1S_J70lOR8&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&vps=50.032:PL&bwm=50.032:1621759:0.643&bwe=50.032:3806991&bat=50.032:0.72:0&cmt=50.032:48.346&bh=50.032:63.808&qclc=ChBydE5HUTR6NmJ0QUFoZ3FlEAY"
+    },
+    {
+      "time": "08:28:36.958",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (360p)",
+      "details": "https:\/\/embed14-uqload.test\/hls2\/01\/04580\/t4qoxo5dvhgh_n\/index-v1-a1.m3u8?t=<len:43>&s=1797226114&e=14400&v=1860761&i=0.0&sp=0"
+    },
+    {
+      "time": "08:28:37.222",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:37.478",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (Auto)",
+      "details": "https:\/\/embed14-uqload.test\/hls2\/01\/04580\/t4qoxo5dvhgh_n\/index-v1-a1.m3u8?t=<len:43>&s=1797226114&e=14400&v=1860761&i=0.0&sp=0"
+    },
+    {
+      "time": "08:28:37.734",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=15&alr=yes"
+    },
+    {
+      "time": "08:28:38.284",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed14-uqload.test\/embed-oxe4b4hanr58.html"
+    },
+    {
+      "time": "08:28:39.326",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:39.869",
+      "category": "CLICK",
+      "summary": "Clic button.group\/pill.flex \"lecteur moviez\"",
+      "details": "\/film\/harry-potter-a-lecole-des-sorciers"
+    },
+    {
+      "time": "08:28:39.899",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host16.test\/671?lang=fr&autoplay=1"
+    },
+    {
+      "time": "08:28:40.998",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host16.test\/api\/v2\/stream"
+    },
+    {
+      "time": "08:28:41.026",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host16.test\/671?lang=fr&autoplay=1"
+    },
+    {
+      "time": "08:28:41.424",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:43.026",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host16.test\/api\/v2\/stream"
+    },
+    {
+      "time": "08:28:43.166",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host16.test\/671?lang=fr&autoplay=1"
+    },
+    {
+      "time": "08:28:43.518",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:45.073",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=16&alr=yes"
+    },
+    {
+      "time": "08:28:45.257",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host16.test\/671?lang=fr&autoplay=1"
+    },
+    {
+      "time": "08:28:45.296",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=17&alr=yes"
+    },
+    {
+      "time": "08:28:45.648",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:46.255",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rtNGQ4z6btAAhgqe&el=embedded&ns=yt&fexp=<len:580>&cl=1039592811&seq=7&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&event=streamingstats&plid=AAZikU1S_J70lOR8&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&vps=60.027:PL&bwm=60.027:1357269:0.512&bwe=60.027:3869076&bat=60.027:0.72:0&cmt=60.027:58.353&bh=60.027:75.272&qclc=ChBydE5HUTR6NmJ0QUFoZ3FlEAc"
+    },
+    {
+      "time": "08:28:47.357",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host16.test\/671?lang=fr&autoplay=1"
+    },
+    {
+      "time": "08:28:47.373",
+      "category": "CLICK",
+      "summary": "Clic button.group\/pill.flex \"lecteur vidzy pub\"",
+      "details": "\/film\/harry-potter-a-lecole-des-sorciers"
+    },
+    {
+      "time": "08:28:47.390",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host17.test\/movie\/671\/vf"
+    },
+    {
+      "time": "08:28:47.716",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:48.123",
+      "category": "ERROR",
+      "summary": "HTTP 404 (iframe lecteur)",
+      "details": "https:\/\/host17.test\/movie\/671\/vf"
+    },
+    {
+      "time": "08:28:48.264",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=18&alr=yes"
+    },
+    {
+      "time": "08:28:48.381",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247667&ei=U34fa6-5E_zKp-oPwfvymA8&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=183&met=1797226067,&mh=b7&mm=31,29&mn=sn-uxah5-uogl,sn-woc7knek&ms=au,rdu&mv=m&mvi=1&pl=24&rms=au,au&pcm2=no&initcwndbps=613000&spc=<len:74>&svpuc=1&ns=4yhIacbWkGemsDGb2xxP4aUa&sabr=1&rqh=1&mt=1797225461&fvip=5&epbp=1&keepalive=yes&fexp=51565115,52183203,52338434&c=WEB_EMBEDDED_PLAYER&n=-aHguvQQ82x75w&sparams=<len:64>&sig=<len:100>&lsparams=<len:45>&lsig=<len:100>&cpn=rtNGQ4z6btAAhgqe&cver=2.20261211.00.00&rn=19&alr=yes"
+    },
+    {
+      "time": "08:28:49.855",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:50.026",
+      "category": "CLICK",
+      "summary": "Clic button.group\/pill.flex \"lecteur flux pub\"",
+      "details": "\/film\/harry-potter-a-lecole-des-sorciers"
+    },
+    {
+      "time": "08:28:50.045",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/embed\/zenix?tmdb=671&type=movie&lang=vf"
+    },
+    {
+      "time": "08:28:51.603",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/api\/embed-player\/warm?tmdb=671&type=movie&season=1&episode=1"
+    },
+    {
+      "time": "08:28:51.617",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/api\/embed-player\/sources?sid=7XlnC5IZLgMszbs5lx6PWfrXFv8h0b2C&lang=vf&probe_s4=1"
+    },
+    {
+      "time": "08:28:51.645",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host18.test\/embed\/zenix?tmdb=671&type=movie&lang=vf"
+    },
+    {
+      "time": "08:28:51.807",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/api\/embed-player\/sources?sid=7XlnC5IZLgMszbs5lx6PWfrXFv8h0b2C&lang=vf"
+    },
+    {
+      "time": "08:28:51.914",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:53.578",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/api\/partner-v2\/status?sid=7XlnC5IZLgMszbs5lx6PWfrXFv8h0b2C&token=<len:75>"
+    },
+    {
+      "time": "08:28:53.607",
+      "category": "API",
+      "summary": "fetch POST \/api\/watch-time",
+      "details": "\/api\/watch-time"
+    },
+    {
+      "time": "08:28:53.611",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/watch-time"
+    },
+    {
+      "time": "08:28:53.682",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host18.test\/embed\/zenix?tmdb=671&type=movie&lang=vf"
+    },
+    {
+      "time": "08:28:53.978",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/api\/embed-player\/sources?sid=7XlnC5IZLgMszbs5lx6PWfrXFv8h0b2C&lang=vf"
+    },
+    {
+      "time": "08:28:54.019",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:55.790",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host18.test\/embed\/zenix?tmdb=671&type=movie&lang=vf"
+    },
+    {
+      "time": "08:28:56.111",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/api\/partner-v2\/status?sid=7XlnC5IZLgMszbs5lx6PWfrXFv8h0b2C&token=<len:75>"
+    },
+    {
+      "time": "08:28:56.132",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:56.236",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rtNGQ4z6btAAhgqe&el=embedded&ns=yt&fexp=<len:580>&cl=1039592811&seq=8&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&event=streamingstats&plid=AAZikU1S_J70lOR8&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&vps=70.027:PL&bwm=70.027:246139:0.188&bwe=70.027:3905130&bat=70.027:0.72:0&cmt=70.027:68.343&bh=70.027:140.432&qclc=ChBydE5HUTR6NmJ0QUFoZ3FlEAg"
+    },
+    {
+      "time": "08:28:57.870",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host18.test\/embed\/zenix?tmdb=671&type=movie&lang=vf"
+    },
+    {
+      "time": "08:28:58.218",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:28:59.662",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/api\/partner-v2\/status?sid=7XlnC5IZLgMszbs5lx6PWfrXFv8h0b2C&token=<len:75>"
+    },
+    {
+      "time": "08:28:59.986",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host18.test\/embed\/zenix?tmdb=671&type=movie&lang=vf"
+    },
+    {
+      "time": "08:29:00.329",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:01.655",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/api\/partner-v2\/status?sid=7XlnC5IZLgMszbs5lx6PWfrXFv8h0b2C&token=<len:75>"
+    },
+    {
+      "time": "08:29:02.089",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host18.test\/embed\/zenix?tmdb=671&type=movie&lang=vf"
+    },
+    {
+      "time": "08:29:02.415",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:03.646",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/api\/partner-v2\/status?sid=7XlnC5IZLgMszbs5lx6PWfrXFv8h0b2C&token=<len:75>"
+    },
+    {
+      "time": "08:29:04.178",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host18.test\/embed\/zenix?tmdb=671&type=movie&lang=vf"
+    },
+    {
+      "time": "08:29:04.547",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:05.481",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/api\/partner-v2\/status?sid=7XlnC5IZLgMszbs5lx6PWfrXFv8h0b2C&token=<len:75>"
+    },
+    {
+      "time": "08:29:06.268",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host18.test\/embed\/zenix?tmdb=671&type=movie&lang=vf"
+    },
+    {
+      "time": "08:29:06.624",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:07.778",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host18.test\/api\/partner-v2\/status?sid=7XlnC5IZLgMszbs5lx6PWfrXFv8h0b2C&token=<len:75>"
+    },
+    {
+      "time": "08:29:08.391",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host18.test\/embed\/zenix?tmdb=671&type=movie&lang=vf"
+    },
+    {
+      "time": "08:29:08.751",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/JLQWS1fTsac?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:08.951",
+      "category": "CLICK",
+      "summary": "Clic a.group\/logo.shrink-0 \"MIAW\"",
+      "details": "\/"
+    },
+    {
+      "time": "08:29:09.016",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rtNGQ4z6btAAhgqe&el=embedded&ns=yt&fexp=<len:580>&cl=1039592811&seq=9&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&event=streamingstats&plid=AAZikU1S_J70lOR8&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&vps=82.814:N&bwe=82.814:3905130&bat=82.814:0.72:0&cmt=82.814:81.127&bh=82.814:140.432&qclc=ChBydE5HUTR6NmJ0QUFoZ3FlEAk"
+    },
+    {
+      "time": "08:29:09.072",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/watchtime?ns=yt&el=embedded&cpn=rtNGQ4z6btAAhgqe&ver=2&cmt=81.127&fmt=247&fs=0&rt=82.87&euri=https:\/\/miaw.tv\/&lact=82921&cl=1039592811&state=paused&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&autoplay=1&final=1&hl=fr_FR&cr=US&len=141&afmt=251&idpj=-2&ldpj=-24&rti=88&size=1920:1080:2.5&inview=0&st=46.351&et=81.127&muted=1&conn=7&cc=a.fr&docid=JLQWS1fTsac&ei=U34fa6-5E_zKp-oPwfvymA8&plid=AAZikU1S_J70lOR8&referrer=<len:203>&of=NEutGPB_dWExsIqVMM98zQ&vm=<len:219>"
+    },
+    {
+      "time": "08:29:16.511",
+      "category": "CLICK",
+      "summary": "Clic a.flex.h-14 \"Mon profil\"",
+      "details": "\/login?next=%2Fsettings%2Fprofile"
+    },
+    {
+      "time": "08:29:17.322",
+      "category": "CLICK",
+      "summary": "Clic html._0oON0G_variable.EDrWsq_variable \"CONNEXION Connecte-toi pour accéder à tes paramètres. Pas en\"",
+      "details": "\/login"
+    },
+    {
+      "time": "08:29:20.281",
+      "category": "CLICK",
+      "summary": "Clic a.inline-flex.h-8 \"Retour au site\"",
+      "details": "\/"
+    },
+    {
+      "time": "08:29:20.911",
+      "category": "CLICK",
+      "summary": "Clic a.inline-flex.h-8 \"Retour au site\"",
+      "details": "\/"
+    },
+    {
+      "time": "08:29:21.399",
+      "category": "CLICK",
+      "summary": "Clic div.skeleton.skel-poster",
+      "details": "\/"
+    },
+    {
+      "time": "08:29:26.515",
+      "category": "CLICK",
+      "summary": "Clic a.group\/top.relative \"1 HD 7,8 \/10\"",
+      "details": "\/film\/clayface"
+    },
+    {
+      "time": "08:29:29.125",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:29.473",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/s\/_\/ytembeds\/_\/ss\/k=ytembeds.base.MH0AQNE8KmI.L.W.O\/am=AAAAAAABAOA\/d=1\/br=1\/rs=AGKMywELj-42Z1vDEkdilrqEN-7YFLN53Q\/m=root,base"
+    },
+    {
+      "time": "08:29:29.570",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/s\/_\/ytembeds\/_\/js\/k=ytembeds.base.en_US.S-Np5GzFT5A.2021.O\/am=AAAAAAABAOA\/d=1\/excm=base,root\/br=1\/rs=AGKMywGFRs5XUQOAAG-W_5jfiTrPeePtWQ\/m=root,base"
+    },
+    {
+      "time": "08:29:29.571",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/s\/player\/b6fad11a\/player_embed_es6_tcl.vflset\/fr_FR\/base.js"
+    },
+    {
+      "time": "08:29:29.799",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/s\/_\/ytembeds\/_\/js\/k=ytembeds.base.en_US.S-Np5GzFT5A.2021.O\/ck=ytembeds.base.MH0AQNE8KmI.L.W.O\/am=AAAAAAABAOA\/d=1\/exm=base,root\/excm=base,root\/ed=1\/br=1\/rs=AGKMywHfQl2DaBt0HxONO31Pv0LB72Yipw\/m=r78Drb"
+    },
+    {
+      "time": "08:29:30.032",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:30.348",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247770&ei=un4fa7rlOYOWmLAPweXZ0AE&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=203&met=1797226170,&mh=Du&mm=31,29&mn=sn-uxah5-uoge,sn-woc7kne7&ms=au,rdu&mv=m&mvi=2&pl=24&rms=au,au&pcm2=no&initcwndbps=555875&spc=<len:74>&svpuc=1&ns=d0IcGbnjRgoJygUvUA0Lg4Ua&sabr=1&rqh=1&mt=1797225726&fvip=3&epbp=1&keepalive=yes&fexp=51565116,52183203&c=WEB_EMBEDDED_PLAYER&n=ubnodjgRPArrNQ&sparams=<len:64>&sig=<len:104>&lsparams=<len:45>&lsig=<len:104>&cpn=rt3AaFK3Z1dcckQu&cver=2.20261211.00.00&rn=1&alr=yes"
+    },
+    {
+      "time": "08:29:30.573",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rt3AaFK3Z1dcckQu&el=embedded&ns=yt&fexp=<len:568>&cl=1039592811&seq=1&docid=C3HH7_FQlRY&ei=un4fa7rlOYOWmLAPweXZ0AE&event=streamingstats&plid=AAZikVOAP4yO3j9i&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&vps=0.000:N,0.053:B,0.709:B,0.709:B&cat=streaming,sabr,rqs,rqs2&vis=0.053:0&cmt=0.053:0.000,0.709:0.000&conn=0.053:7&bh=0.053:0.000,0.709:0.000&afs=<len:52>&vfs=0.709:247:399::a:sms.2:CAEoAQ&view=0.709:1920:1080:2.5&bwm=0.709:38012:0.219&bwe=0.709:3905130&bat=0.709:0.72:0&qclc=ChBydDNBYUZLM1oxZGNja1F1EAE"
+    },
+    {
+      "time": "08:29:30.638",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:30.975",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/s\/_\/ytembeds\/_\/js\/k=ytembeds.base.en_US.S-Np5GzFT5A.2021.O\/ck=ytembeds.base.MH0AQNE8KmI.L.W.O\/am=AAAAAAABAOA\/d=1\/exm=base,r78Drb,root\/excm=base,root\/ed=1\/br=1\/rs=AGKMywHfQl2DaBt0HxONO31Pv0LB72Yipw\/m=Nuilue"
+    },
+    {
+      "time": "08:29:30.982",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/playback?ns=yt&el=embedded&cpn=rt3AaFK3Z1dcckQu&ver=2&cmt=0.038&fmt=247&fs=0&rt=1.117&euri=https:\/\/miaw.tv\/&lact=1164&cl=1039592811&mos=1&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&autoplay=1&epm=1&hl=fr_FR&cr=US&len=100&fexp=<len:568>&rtn=12&afmt=251&size=1920:1080:2.5&inview=0&muted=1&conn=7&docid=C3HH7_FQlRY&ei=un4fa7rlOYOWmLAPweXZ0AE&plid=AAZikVOAP4yO3j9i&referrer=<len:203>&of=k5RUib6Kr9lPzoBX3wPIPA&vm=<len:227>"
+    },
+    {
+      "time": "08:29:31.024",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247770&ei=un4fa7rlOYOWmLAPweXZ0AE&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=203&met=1797226170,&mh=Du&mm=31,29&mn=sn-uxah5-uoge,sn-woc7kne7&ms=au,rdu&mv=m&mvi=2&pl=24&rms=au,au&pcm2=no&initcwndbps=555875&spc=<len:74>&svpuc=1&ns=d0IcGbnjRgoJygUvUA0Lg4Ua&sabr=1&rqh=1&mt=1797225726&fvip=3&epbp=1&keepalive=yes&fexp=51565116,52183203&c=WEB_EMBEDDED_PLAYER&n=ubnodjgRPArrNQ&sparams=<len:64>&sig=<len:104>&lsparams=<len:45>&lsig=<len:104>&cpn=rt3AaFK3Z1dcckQu&cver=2.20261211.00.00&rn=2&alr=yes"
+    },
+    {
+      "time": "08:29:31.241",
+      "category": "API",
+      "summary": "fetch GET \/api\/watch\/movie\/1400940",
+      "details": "\/api\/watch\/movie\/1400940"
+    },
+    {
+      "time": "08:29:31.249",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/watch\/movie\/1400940"
+    },
+    {
+      "time": "08:29:31.353",
+      "category": "CLICK",
+      "summary": "Clic a.inline-flex.h-12 \"Regarder\"",
+      "details": "\/film\/clayface\/regarder"
+    },
+    {
+      "time": "08:29:31.940",
+      "category": "API",
+      "summary": "fetch GET \/api\/blink\/codec\/eyJraW5kIjoibW92aWUiLCJ0bWRiSWQiOjE0MDA5NDAsImxhbmd1YWdlIjoidmYiLCJleHBpcmVzQXQiOjE3OTcyMzMzNzIsIm5vbmNlIjoiUVRlbldLaGM4bGM",
+      "details": "\/api\/blink\/codec\/eyJraW5kIjoibW92aWUiLCJ0bWRiSWQiOjE0MDA5NDAsImxhbmd1YWdlIjoidmYiLCJleHBpcmVzQXQiOjE3OTcyMzMzNzIsIm5vbmNlIjoiUVRlbldLaGM4bGMiLCJuZXQiOiI2cktTOE90MUt1VlFqSXlZIn0.bRJrANUZvmPeMw43g_y1ZFT1WYzPJqgx-JA3PRTrqvI"
+    },
+    {
+      "time": "08:29:31.947",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/blink\/codec\/eyJraW5kIjoibW92aWUiLCJ0bWRiSWQiOjE0MDA5NDAsImxhbmd1YWdlIjoidmYiLCJleHBpcmVzQXQiOjE3OTcyMzMzNzIsIm5vbmNlIjoiUVRlbldLaGM4bGMiLCJuZXQiOiI2cktTOE90MUt1VlFqSXlZIn0.bRJrANUZvmPeMw43g_y1ZFT1WYzPJqgx-JA3PRTrqvI"
+    },
+    {
+      "time": "08:29:31.970",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/blink\/v\/eyJraW5kIjoibW92aWUiLCJ0bWRiSWQiOjE0MDA5NDAsImxhbmd1YWdlIjoidmYiLCJleHBpcmVzQXQiOjE3OTcyMzMzNzIsIm5vbmNlIjoiUVRlbldLaGM4bGMiLCJuZXQiOiI2cktTOE90MUt1VlFqSXlZIn0.bRJrANUZvmPeMw43g_y1ZFT1WYzPJqgx-JA3PRTrqvI"
+    },
+    {
+      "time": "08:29:32.264",
+      "category": "DOM",
+      "summary": "Structure \/film\/clayface",
+      "details": "{\"reason\":\"page_finished\",\"path\":\"\/film\/clayface\",\"cf\":false,\"forms\":[],\"selects\":[],\"linksCount\":9,\"linksSample\":[{\"text\":\"Animés\",\"href\":\"\/animes\"},{\"text\":\"Catalogue\",\"href\":\"\/catalogue\"},{\"text\":\"Animés\",\"href\":\"\/animes\"},{\"text\":\"Animés\",\"href\":\"\/animes\"},{\"text\":\"Catalogue\",\"href\":\"\/catalogue\"}],\"iframes\":[{\"id\":\"\",\"cls\":\"\",\"src\":\"https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0\"}],\"jsVars\":[]}"
+    },
+    {
+      "time": "08:29:32.431",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:33.436",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/embed\/establish_zw"
+    },
+    {
+      "time": "08:29:34.435",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:34.471",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/atr?ns=yt&el=embedded&cpn=rt3AaFK3Z1dcckQu&ver=2&cmt=3.477&fmt=247&fs=0&rt=4.581&euri=https:\/\/miaw.tv\/&lact=4628&cl=1039592811&mos=1&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&autoplay=1&epm=1&hl=fr_FR&cr=US&len=100&fexp=<len:568>&afmt=251&muted=1&conn=7&docid=C3HH7_FQlRY&ei=un4fa7rlOYOWmLAPweXZ0AE&plid=AAZikVOAP4yO3j9i&vm=<len:227>"
+    },
+    {
+      "time": "08:29:35.103",
+      "category": "SNIFF",
+      "summary": "Flux MP4 capturé (Auto)",
+      "details": "https:\/\/source1.test\/api\/blink\/v\/eyJraW5kIjoibW92aWUiLCJ0bWRiSWQiOjE0MDA5NDAsImxhbmd1YWdlIjoidmYiLCJleHBpcmVzQXQiOjE3OTcyMzMzNzIsIm5vbmNlIjoiUVRlbldLaGM4bGMiLCJuZXQiOiI2cktTOE90MUt1VlFqSXlZIn0.bRJrANUZvmPeMw43g_y1ZFT1WYzPJqgx-JA3PRTrqvI"
+    },
+    {
+      "time": "08:29:36.432",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:36.574",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/player\/quality"
+    },
+    {
+      "time": "08:29:36.588",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/player\/event"
+    },
+    {
+      "time": "08:29:37.080",
+      "category": "API",
+      "summary": "fetch POST \/api\/watch-time",
+      "details": "\/api\/watch-time"
+    },
+    {
+      "time": "08:29:37.085",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/watch-time"
+    },
+    {
+      "time": "08:29:37.344",
+      "category": "SNIFF",
+      "summary": "Flux MP4 capturé (Auto)",
+      "details": "https:\/\/host19.test\/movies\/Clayface-2026.mp4?ff=1797240574.RX4NJHOGfmTseyVTON58bnlI"
+    },
+    {
+      "time": "08:29:37.415",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247770&ei=un4fa7rlOYOWmLAPweXZ0AE&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=203&met=1797226170,&mh=Du&mm=31,29&mn=sn-uxah5-uoge,sn-woc7kne7&ms=au,rdu&mv=m&mvi=2&pl=24&rms=au,au&pcm2=no&initcwndbps=555875&spc=<len:74>&svpuc=1&ns=d0IcGbnjRgoJygUvUA0Lg4Ua&sabr=1&rqh=1&mt=1797225726&fvip=3&epbp=1&keepalive=yes&fexp=51565116,52183203&c=WEB_EMBEDDED_PLAYER&n=ubnodjgRPArrNQ&sparams=<len:64>&sig=<len:104>&lsparams=<len:45>&lsig=<len:104>&cpn=rt3AaFK3Z1dcckQu&cver=2.20261211.00.00&rn=3&alr=yes"
+    },
+    {
+      "time": "08:29:38.307",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:38.579",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/player\/quality"
+    },
+    {
+      "time": "08:29:38.897",
+      "category": "CLICK",
+      "summary": "Clic button.group\/pill.flex \"lecteur miaw 2 HD\"",
+      "details": "\/film\/clayface"
+    },
+    {
+      "time": "08:29:38.919",
+      "category": "API",
+      "summary": "fetch GET \/api\/miwav\/hd\/aca531d4.m3u8?json=1",
+      "details": "\/api\/miwav\/hd\/aca531d4.m3u8?json=1"
+    },
+    {
+      "time": "08:29:38.927",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/miwav\/hd\/aca531d4.m3u8?json=1"
+    },
+    {
+      "time": "08:29:38.928",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/player\/cast"
+    },
+    {
+      "time": "08:29:39.237",
+      "category": "API",
+      "summary": "fetch GET https:\/\/source1.test\/api\/miwav\/hd\/aca531d4.m3u8",
+      "details": "https:\/\/source1.test\/api\/miwav\/hd\/aca531d4.m3u8"
+    },
+    {
+      "time": "08:29:39.242",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/miwav\/hd\/aca531d4.m3u8"
+    },
+    {
+      "time": "08:29:39.549",
+      "category": "API",
+      "summary": "fetch GET \/api\/miwav\/hd\/aca531d4.m3u8",
+      "details": "\/api\/miwav\/hd\/aca531d4.m3u8"
+    },
+    {
+      "time": "08:29:39.567",
+      "category": "API",
+      "summary": "fetch GET \/api\/miwav\/hd\/aca531d4.m3u8?r=1&json=1",
+      "details": "\/api\/miwav\/hd\/aca531d4.m3u8?r=1&json=1"
+    },
+    {
+      "time": "08:29:39.570",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/miwav\/hd\/aca531d4.m3u8?r=1&json=1"
+    },
+    {
+      "time": "08:29:39.882",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rt3AaFK3Z1dcckQu&el=embedded&ns=yt&fexp=<len:568>&cl=1039592811&seq=2&docid=C3HH7_FQlRY&ei=un4fa7rlOYOWmLAPweXZ0AE&event=streamingstats&plid=AAZikVOAP4yO3j9i&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&bwm=<len:39>&bwe=1.051:2881232,10.019:3587887&bat=1.051:0.72:0,10.019:0.72:0&cmt=1.051:0.028,1.814:0.710,10.019:8.917&bh=1.051:4.321,10.019:26.208&vps=1.051:PL,10.019:PL&user_intent=0.017&df=10.019:0&qclc=ChBydDNBYUZLM1oxZGNja1F1EAI"
+    },
+    {
+      "time": "08:29:40.054",
+      "category": "API",
+      "summary": "fetch GET https:\/\/source1.test\/api\/miwav\/hd\/aca531d4.m3u8?r=1",
+      "details": "https:\/\/source1.test\/api\/miwav\/hd\/aca531d4.m3u8?r=1"
+    },
+    {
+      "time": "08:29:40.061",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/miwav\/hd\/aca531d4.m3u8?r=1"
+    },
+    {
+      "time": "08:29:40.416",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:40.482",
+      "category": "API",
+      "summary": "fetch GET \/api\/miwav\/hd\/aca531d4.m3u8?r=1",
+      "details": "\/api\/miwav\/hd\/aca531d4.m3u8?r=1"
+    },
+    {
+      "time": "08:29:40.521",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/iframe\/aca531d4"
+    },
+    {
+      "time": "08:29:40.989",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/player\/cast"
+    },
+    {
+      "time": "08:29:41.128",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host5.test\/ajax\/libs\/jquery\/3.5.1\/jquery.min.js"
+    },
+    {
+      "time": "08:29:41.872",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/watchtime?ns=yt&el=embedded&cpn=rt3AaFK3Z1dcckQu&ver=2&cmt=10.901&fmt=247&fs=0&rt=12.01&euri=https:\/\/miaw.tv\/&lact=12057&cl=1039592811&state=playing&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&autoplay=1&hl=fr_FR&cr=US&len=100&rtn=22&afmt=251&idpj=0&ldpj=-35&rti=12&size=1920:1080:2.5&inview=0&st=0&et=10.901&muted=1&conn=7&docid=C3HH7_FQlRY&ei=un4fa7rlOYOWmLAPweXZ0AE&plid=AAZikVOAP4yO3j9i&referrer=<len:203>&of=k5RUib6Kr9lPzoBX3wPIPA&vm=<len:227>"
+    },
+    {
+      "time": "08:29:42.541",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:44.433",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247770&ei=un4fa7rlOYOWmLAPweXZ0AE&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=203&met=1797226170,&mh=Du&mm=31,29&mn=sn-uxah5-uoge,sn-woc7kne7&ms=au,rdu&mv=m&mvi=2&pl=24&rms=au,au&pcm2=no&initcwndbps=555875&spc=<len:74>&svpuc=1&ns=d0IcGbnjRgoJygUvUA0Lg4Ua&sabr=1&rqh=1&mt=1797225726&fvip=3&epbp=1&keepalive=yes&fexp=51565116,52183203&c=WEB_EMBEDDED_PLAYER&n=ubnodjgRPArrNQ&sparams=<len:64>&sig=<len:104>&lsparams=<len:45>&lsig=<len:104>&cpn=rt3AaFK3Z1dcckQu&cver=2.20261211.00.00&rn=4&alr=yes"
+    },
+    {
+      "time": "08:29:44.610",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:45.427",
+      "category": "CLICK",
+      "summary": "Clic button.group\/pill.flex \"lecteur uqload\"",
+      "details": "\/film\/clayface"
+    },
+    {
+      "time": "08:29:45.454",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed14-uqload.test\/embed-jd8vdq9i03f3.html"
+    },
+    {
+      "time": "08:29:46.712",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:48.822",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:49.883",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rt3AaFK3Z1dcckQu&el=embedded&ns=yt&fexp=<len:568>&cl=1039592811&seq=3&docid=C3HH7_FQlRY&ei=un4fa7rlOYOWmLAPweXZ0AE&event=streamingstats&plid=AAZikVOAP4yO3j9i&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&vps=20.019:PL&bwm=20.019:347908:0.182&bwe=20.019:3594909&bat=20.019:0.72:0&cmt=20.019:18.916&bh=20.019:21.279&qclc=ChBydDNBYUZLM1oxZGNja1F1EAM"
+    },
+    {
+      "time": "08:29:50.919",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:51.162",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247770&ei=un4fa7rlOYOWmLAPweXZ0AE&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=203&met=1797226170,&mh=Du&mm=31,29&mn=sn-uxah5-uoge,sn-woc7kne7&ms=au,rdu&mv=m&mvi=2&pl=24&rms=au,au&pcm2=no&initcwndbps=555875&spc=<len:74>&svpuc=1&ns=d0IcGbnjRgoJygUvUA0Lg4Ua&sabr=1&rqh=1&mt=1797225726&fvip=3&epbp=1&keepalive=yes&fexp=51565116,52183203&c=WEB_EMBEDDED_PLAYER&n=ubnodjgRPArrNQ&sparams=<len:64>&sig=<len:104>&lsparams=<len:45>&lsig=<len:104>&cpn=rt3AaFK3Z1dcckQu&cver=2.20261211.00.00&rn=5&alr=yes"
+    },
+    {
+      "time": "08:29:51.869",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/watchtime?ns=yt&el=embedded&cpn=rt3AaFK3Z1dcckQu&ver=2&cmt=20.9&fmt=247&fs=0&rt=22.007&euri=https:\/\/miaw.tv\/&lact=22054&cl=1039592811&state=playing&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&autoplay=1&hl=fr_FR&cr=US&len=100&rtn=32&afmt=251&idpj=0&ldpj=-35&rti=22&size=1920:1080:2.5&inview=0&st=10.901&et=20.9&muted=1&conn=7&docid=C3HH7_FQlRY&ei=un4fa7rlOYOWmLAPweXZ0AE&plid=AAZikVOAP4yO3j9i&referrer=<len:203>&of=k5RUib6Kr9lPzoBX3wPIPA&vm=<len:227>"
+    },
+    {
+      "time": "08:29:53.023",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:55.122",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:55.573",
+      "category": "API",
+      "summary": "fetch POST \/api\/watch-time",
+      "details": "\/api\/watch-time"
+    },
+    {
+      "time": "08:29:55.583",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/api\/watch-time"
+    },
+    {
+      "time": "08:29:56.609",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host2.test\/videoplayback?expire=1797247770&ei=un4fa7rlOYOWmLAPweXZ0AE&ip=102.17.118.76&id=<len:46>&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=203&met=1797226170,&mh=Du&mm=31,29&mn=sn-uxah5-uoge,sn-woc7kne7&ms=au,rdu&mv=m&mvi=2&pl=24&rms=au,au&pcm2=no&initcwndbps=555875&spc=<len:74>&svpuc=1&ns=d0IcGbnjRgoJygUvUA0Lg4Ua&sabr=1&rqh=1&mt=1797225726&fvip=3&epbp=1&keepalive=yes&fexp=51565116,52183203&c=WEB_EMBEDDED_PLAYER&n=ubnodjgRPArrNQ&sparams=<len:64>&sig=<len:104>&lsparams=<len:45>&lsig=<len:104>&cpn=rt3AaFK3Z1dcckQu&cver=2.20261211.00.00&fallback_count=1&rn=6&alr=yes"
+    },
+    {
+      "time": "08:29:57.247",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:57.918",
+      "category": "CLICK",
+      "summary": "Clic button.group\/pill.flex \"lecteur vidzy pub\"",
+      "details": "\/film\/clayface"
+    },
+    {
+      "time": "08:29:57.939",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host17.test\/movie\/1400940\/vf"
+    },
+    {
+      "time": "08:29:59.331",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:29:59.903",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rt3AaFK3Z1dcckQu&el=embedded&ns=yt&fexp=<len:568>&cl=1039592811&seq=4&docid=C3HH7_FQlRY&ei=un4fa7rlOYOWmLAPweXZ0AE&event=streamingstats&plid=AAZikVOAP4yO3j9i&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&bwe=26.738:1797454,30.035:1797454&bat=26.738:0.72:0,30.035:0.72:0&cmt=26.738:25.632,30.035:28.934&bh=26.738:14.608,30.035:11.138&vps=30.035:PL&qclc=ChBydDNBYUZLM1oxZGNja1F1EAQ"
+    },
+    {
+      "time": "08:30:01.404",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:30:01.696",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/watchtime?ns=yt&el=embedded&cpn=rt3AaFK3Z1dcckQu&ver=2&cmt=30.5&fmt=247&fs=0&rt=31.83&euri=https:\/\/miaw.tv\/&lact=31873&cl=1039592811&state=paused&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&autoplay=1&hl=fr_FR&cr=US&len=100&afmt=251&idpj=0&ldpj=-35&rti=32&size=1920:1080:2.5&inview=0&st=20.9&et=30.614&muted=1&conn=7&docid=C3HH7_FQlRY&ei=un4fa7rlOYOWmLAPweXZ0AE&plid=AAZikVOAP4yO3j9i&referrer=<len:203>&of=k5RUib6Kr9lPzoBX3wPIPA&vm=<len:227>"
+    },
+    {
+      "time": "08:30:03.536",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:30:05.640",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:30:07.723",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:30:10.421",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:30:10.425",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed1-okru.test\/api\/stats\/qoe?fmt=247&afmt=251&cpn=rt3AaFK3Z1dcckQu&el=embedded&ns=yt&fexp=<len:568>&cl=1039592811&seq=5&docid=C3HH7_FQlRY&ei=un4fa7rlOYOWmLAPweXZ0AE&event=streamingstats&plid=AAZikVOAP4yO3j9i&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=159.0.8154.58&c=WEB_EMBEDDED_PLAYER&cver=2.20261211.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&bwe=31.807:1797454&bat=<len:55>&vis=31.807:3&cmt=<len:55>&bh=<len:51>&vps=31.837:PA&qclc=ChBydDNBYUZLM1oxZGNja1F1EAU"
+    },
+    {
+      "time": "08:30:12.432",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:30:14.420",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    },
+    {
+      "time": "08:30:16.426",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/embed1-okru.test\/embed\/C3HH7_FQlRY?autoplay=1&mute=1&vq=hd1080&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=https:\/\/miaw.tv"
+    }
+  ]
+}
